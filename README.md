@@ -5,12 +5,6 @@ This project showcases my skills, projects, and contact information in a clean a
 
 ---
 
-## 🚀 Live Preview
-(If hosted on GitHub Pages, add link here)
-👉 https://your-username.github.io/your-repo/
-
----
-
 ## 📌 Features
 - Fully responsive design (mobile + desktop)
 - Modern UI with clean layout
